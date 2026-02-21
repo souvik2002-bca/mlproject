@@ -1,0 +1,18 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: blue;
+    height: 300px;
+}
+
+.c{
+    width: 350px;
+    margin: 100px;
+    padding: 20px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    text-align: center;
+    height: 300px;
+}
+.c h1{
+    color: red;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+    <div class="c">
+        <h2>CUSTOMER PURCHESE PREDICTION</h2>
+        <form action="/predict" method="post">
+            <label>GENDER</label>
+            <select name="gender">
+                <option value="1">MALE</option>
+                <option value="0">FEMALE</option>
+            </select>
+            <label>AGE</label>
+            <input type="number" name="age" placeholder=" enter your age" required>
+
+            <label>Salary</label>
+            <input type="number" name="salary" placeholder="enter your age" required>
+
+            <button type="submit">PREDICT</button>
+        </form>
+        <h1>{{prediction_text}}</h1>
+    </div>
+</body>
+</html>
